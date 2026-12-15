@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="TOP_CENTER" prefHeight="700.0" prefWidth="600.0" spacing="12.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.jorgegaro.clinica.vista.gestion.GestionAlergiasMedicamentos">
+   <padding>
+      <Insets bottom="20.0" left="30.0" right="30.0" top="20.0" />
+   </padding>
+   <children>
+      <Label text="Gestionar alergias">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Label>
+      <Label text="Datos de la alergia y de su medicamento (para editar, indique el id y deje vacío lo que no cambie)" wrapText="true" />
+      <GridPane hgap="10.0" vgap="8.0">
+         <columnConstraints>
+            <ColumnConstraints minWidth="170.0" prefWidth="170.0" />
+            <ColumnConstraints hgrow="ALWAYS" minWidth="10.0" prefWidth="320.0" />
+         </columnConstraints>
+         <children>
+            <Label text="Id (solo para editar)" GridPane.rowIndex="0" />
+            <TextField fx:id="txtId" GridPane.columnIndex="1" GridPane.rowIndex="0" prefWidth="320.0" />
+            <Label text="Nombre de la alergia" GridPane.rowIndex="1" />
+            <TextField fx:id="txtNombreAlergia" GridPane.columnIndex="1" GridPane.rowIndex="1" prefWidth="320.0" />
+            <Label text="Nombre del medicamento" GridPane.rowIndex="2" />
+            <TextField fx:id="txtNombreMedicamento" GridPane.columnIndex="1" GridPane.rowIndex="2" prefWidth="320.0" />
+            <Label text="Principio activo" GridPane.rowIndex="3" />
+            <TextField fx:id="txtPrincipioActivo" GridPane.columnIndex="1" GridPane.rowIndex="3" prefWidth="320.0" />
+            <Label text="Dosis máxima diaria (mg)" GridPane.rowIndex="4" />
+            <TextField fx:id="txtDosisMax" GridPane.columnIndex="1" GridPane.rowIndex="4" prefWidth="320.0" />
+         </children>
+      </GridPane>
+      <HBox alignment="CENTER" spacing="10.0">
+         <children>
+            <Button mnemonicParsing="false" onAction="#guardarNueva" text="Nueva alergia" />
+            <Button mnemonicParsing="false" onAction="#editar" text="Editar alergia" />
+         </children>
+      </HBox>
+      <TextArea fx:id="txtLista" editable="false" prefHeight="300.0" prefWidth="540.0" />
+      <Label fx:id="lblMensaje" wrapText="true" prefWidth="480.0" />
+      <Button mnemonicParsing="false" onAction="#volver" text="Volver" />
+   </children>
+</VBox>

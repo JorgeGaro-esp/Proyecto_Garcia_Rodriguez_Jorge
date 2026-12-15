@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" prefHeight="320.0" prefWidth="480.0" spacing="12.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.jorgegaro.clinica.vista.menus.MenuInvitado">
+   <padding>
+      <Insets bottom="20.0" left="30.0" right="30.0" top="20.0" />
+   </padding>
+   <children>
+      <Label text="Clínica">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Label>
+      <Label text="Bienvenido/a Invitado. Inicia sesión para usar el programa." />
+      <Button mnemonicParsing="false" onAction="#iniciarSesion" text="Iniciar sesión" prefWidth="260.0" />
+      <Button mnemonicParsing="false" onAction="#salir" text="Salir" prefWidth="260.0" />
+   </children>
+</VBox>
